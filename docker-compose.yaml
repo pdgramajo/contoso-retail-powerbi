@@ -1,0 +1,20 @@
+services:
+  sqlserver2022:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver2022
+    restart: unless-stopped
+    ports:
+      - "1433:1433"
+    environment:
+      ACCEPT_EULA: "1"
+      MSSQL_SA_PASSWORD: "yourStrong#Password"
+    cap_add:
+      - SYS_PTRACE
+    volumes:
+      - sqlserver2022_data:/var/opt/mssql
+      - ./dbo/data:/data #monta la carpeta data del proyecto al contenedor
+      - ./dbo/etl_scripts:/etl_scripts
+
+volumes:
+  sqlserver2022_data:
+    name: sqlserver2022_data

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "16HgI3izLpA=",
+  "success": true,
+  "projectFilePath": "/Users/pdgramajo/Desktop/PowerBI_Curso/Contoso_retail/Contoso_retail.sqlproj",
+  "expectedPackageFiles": [
+    "/Users/pdgramajo/.nuget/packages/microsoft.netframework.referenceassemblies/1.0.3/microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "/Users/pdgramajo/.nuget/packages/microsoft.netframework.referenceassemblies.net20/1.0.3/microsoft.netframework.referenceassemblies.net20.1.0.3.nupkg.sha512",
+    "/Users/pdgramajo/.nuget/packages/netstandard.library.ref/2.1.0/netstandard.library.ref.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build">
+  <Sdk Name="Microsoft.Build.Sql" Version="1.0.0" />
+  <PropertyGroup>
+    <Name>Contoso_retail</Name>
+    <ProjectGuid>{BE681DBD-AC4B-4BE7-B342-51B6548DF393}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <ModelCollation>1033, CI</ModelCollation>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include=".vscode\tasks.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <PreDeploy Include="init.sql" />
+    <None Include="docker-compose.yml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="dbo\data\" />
+    <None Include="dbo\data\currencyexchange.csv" />
+    <None Include="dbo\data\customer.csv" />
+    <None Include="dbo\data\customer.fmt" />
+    <None Include="dbo\data\date.csv" />
+    <None Include="dbo\data\orderrows.csv" />
+    <None Include="dbo\data\orders.csv" />
+    <None Include="dbo\data\product.csv" />
+    <None Include="dbo\data\product.fmt" />
+    <None Include="dbo\data\sales.csv" />
+    <None Include="dbo\data\store.csv" />
+  </ItemGroup>
+  <Target Name="BeforeBuild">
+    <Delete Files="$(BaseIntermediateOutputPath)\project.assets.json" />
+  </Target>
+</Project>
