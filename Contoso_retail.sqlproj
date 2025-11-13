@@ -16,6 +16,7 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="dbo\data\" />
+    <Folder Include="dbo\Stored Procedures" />
     <None Include="dbo\data\currencyexchange.csv" />
     <None Include="dbo\data\customer.csv" />
     <None Include="dbo\data\customer.fmt" />
