@@ -47,14 +47,19 @@ SELECT
     TRY_CAST(LTRIM(RTRIM([StoreKey])) AS INT),
     TRY_CAST(LTRIM(RTRIM([OrderDate])) AS DATE),
     TRY_CAST(LTRIM(RTRIM([DeliveryDate])) AS DATE),
-    UPPER(LTRIM(RTRIM([CurrencyCode])))
+    UPPER(NULLIF(
+        REPLACE(REPLACE([CurrencyCode], CHAR(13), ''), CHAR(10), ''),
+        ''
+    ))
+
 FROM dbo.FactOrders_Staging;
 GO
 
 -- =============================================
 -- 4️⃣ Validar carga (opcional)
 -- =============================================
-SELECT TOP (10) *
+SELECT TOP (5)
+    *
 FROM dbo.FactOrders;
 GO
 
