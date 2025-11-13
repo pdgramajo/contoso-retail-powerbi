@@ -88,15 +88,15 @@ SELECT
     [DayOfWeekShort],
     TRY_CAST([DayOfWeekNumber] AS INT),
     TRY_CAST([WorkingDay] AS BIT),
-    TRY_CAST([WorkingDayNumber] AS INT)
+    TRY_CAST(REPLACE(REPLACE([WorkingDayNumber], CHAR(13), ''), CHAR(10), '') AS INT)
 FROM dbo.DimDate_Staging;
 GO
 
 -- =============================================
 -- 4️⃣ Validar los datos cargados
 -- =============================================
-SELECT TOP 10 * FROM dbo.DimDate;
-GO
+-- SELECT TOP 10 * FROM dbo.DimDate;
+-- GO
 
 -- =============================================
 -- 5️⃣ Limpiar la tabla staging
