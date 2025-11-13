@@ -46,7 +46,7 @@ GO
 -- =============================================
 INSERT INTO dbo.DimStore
     (StoreKey, StoreCode, GeoAreaKey, CountryCode, CountryName,
-     State, OpenDate, CloseDate, Description, SquareMeters, Status)
+    State, OpenDate, CloseDate, Description, SquareMeters, Status)
 SELECT
     TRY_CAST(LTRIM(RTRIM(StoreKey)) AS INT),
     LTRIM(RTRIM(StoreCode)),
@@ -58,14 +58,18 @@ SELECT
     TRY_CAST(NULLIF(LTRIM(RTRIM(CloseDate)), '') AS DATE),
     LTRIM(RTRIM(Description)),
     TRY_CAST(NULLIF(LTRIM(RTRIM(SquareMeters)), '') AS DECIMAL(10,2)),
-    LTRIM(RTRIM(Status))
+    NULLIF(
+        REPLACE(REPLACE([Status], CHAR(13), ''), CHAR(10), ''),
+        ''
+    )
 FROM dbo.DimStore_Staging;
 GO
 
 -- =============================================
 -- 4️⃣ Validar carga (opcional)
 -- =============================================
-SELECT TOP (10) *
+SELECT TOP (1)
+    *
 FROM dbo.DimStore;
 GO
 
