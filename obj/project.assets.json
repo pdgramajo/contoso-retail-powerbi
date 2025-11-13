@@ -111,7 +111,6 @@
       "packagesPath": "/Users/pdgramajo/.nuget/packages/",
       "outputPath": "/Users/pdgramajo/Desktop/PowerBI_Curso/Contoso_retail/obj/",
       "projectStyle": "PackageReference",
-      "UsingMicrosoftNETSdk": false,
       "configFilePaths": [
         "/Users/pdgramajo/.nuget/NuGet/NuGet.Config"
       ],
@@ -137,8 +136,7 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      },
-      "SdkAnalysisLevel": "10.0.100"
+      }
     },
     "frameworks": {
       "netstandard2.1": {
@@ -163,8 +161,6 @@
           "net6.0",
           "net7.0",
           "net8.0",
-          "net9.0",
-          "net10.0",
           "netstandard1.0",
           "netstandard1.1",
           "netstandard1.2",
@@ -199,18 +195,12 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "NETStandard.Library.Ref",
-            "version": "[2.1.0, 2.1.0]"
-          }
-        ],
         "frameworkReferences": {
           "NETStandard.Library": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.100/RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.416/RuntimeIdentifierGraph.json"
       }
     }
   }

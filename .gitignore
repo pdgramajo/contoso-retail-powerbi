@@ -1,0 +1,112 @@
+# =============================
+# Azure Data Studio SQL Project
+# =============================
+
+# Build output (DACPACs, logs, temp files)
+bin/
+obj/
+out/
+*.dacpac
+*.dacpac.xml
+*.dacpac.bak
+*.dacpac.orig
+*.dacpac.user
+*.publish.xml
+
+# User-specific settings and profiles
+*.user
+*.suo
+*.userosscache
+*.userprefs
+*.vscode/*
+*.VSCodeCounter/*
+.vscode/
+.vs/
+*.njsproj.user
+*.dbmdl
+*.dbproj.user
+
+# Temporary files and caches
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.swp
+*.swo
+*.DS_Store
+ehthumbs.db
+Thumbs.db
+
+# Backup or intermediate SQL scripts
+*_i.sql
+*_p.sql
+*_predeploy.sql
+*_postdeploy.sql
+*.refactorlog
+*.sqlsettings
+
+# Publish profiles (you can include them manually if you want to share)
+*.publish.xml
+
+# Environment-specific files
+.env
+.env.local
+.env.development
+.env.production
+
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+.Trashes
+._*
+
+# =============================
+# Node / .NET cross environments
+# =============================
+
+# Node (if used in build tasks)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# .NET artifacts (if SDK is installed for publishing)
+*.dll
+*.pdb
+*.exe
+*.mdb
+*.db
+*.ldf
+*.mdf
+project.lock.json
+
+# =============================
+# Optional: backup or data files
+# =============================
+
+# CSV, backups, imports/exports
+*.csv
+*.bak
+*.bak.sql
+*.backup
+*.sqlplan
+*.rdl.data
+*.rdl
+
+# Local database storage (if used)
+*.mdf
+*.ldf
+*.ndf
+*.rptproj.user
+
+# =============================
+# Editor-specific (macOS + ADS)
+# =============================
+
+# Azure Data Studio settings
+ads_config/
+.settings/
+.history/
+workspaceStorage/
+globalStorage/
